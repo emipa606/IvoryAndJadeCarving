@@ -3,4 +3,47 @@
     <BuildType Name="Release" />
   </Configurations>
   <Project Path="CustomLights/CustomLights.csproj" />
+  <Folder Name="/.github/">
+    <File Path="../.github/copilot-instructions.md" />
+  </Folder>
+  <Folder Name="/XML/About/">
+    <File Path="../About/about.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThingDefs_Items/">
+    <File Path="../1.7/Defs/ThingDefs_Items/Items_IvoryJade.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Patches/">
+    <File Path="../1.7/Patches/ACPteam_ACPVanillaStyle.xml" />
+    <File Path="../1.7/Patches/Andross_RoyalThrumbos.xml" />
+    <File Path="../1.7/Patches/CoreTraders.xml" />
+    <File Path="../1.7/Patches/Dajian_ChiTeaditional_Expanded.xml" />
+    <File Path="../1.7/Patches/DankPyon_MedievalOverhaul.xml" />
+    <File Path="../1.7/Patches/dismarzero_VGP_Mamuffalo.xml" />
+    <File Path="../1.7/Patches/Erin_Mountain.xml" />
+    <File Path="../1.7/Patches/Guy_StarWarsAnimalCollection.xml" />
+    <File Path="../1.7/Patches/Khaydar_antelopes.xml" />
+    <File Path="../1.7/Patches/KORBichang_RedDragon.xml" />
+    <File Path="../1.7/Patches/leafzxg_DeerExtensionA.xml" />
+    <File Path="../1.7/Patches/leafzxg_DeerExtensionB.xml" />
+    <File Path="../1.7/Patches/Mlie_LegacyArk.xml" />
+    <File Path="../1.7/Patches/Mlie_LordoftheRimsDwarves.xml" />
+    <File Path="../1.7/Patches/Mlie_LordoftheRimsElvesA.xml" />
+    <File Path="../1.7/Patches/Mlie_LordoftheRimsElvesB.xml" />
+    <File Path="../1.7/Patches/Mlie_Westerado.xml" />
+    <File Path="../1.7/Patches/OskarPotocki_VFE_Vikings.xml" />
+    <File Path="../1.7/Patches/ReGrowth_BOTR_ExtinctAnimalsPack.xml" />
+    <File Path="../1.7/Patches/sarg_alphaanimals.xml" />
+    <File Path="../1.7/Patches/shakeyourbunny_MuffalantCore.xml" />
+    <File Path="../1.7/Patches/spincrus_dinosauria.xml" />
+    <File Path="../1.7/Patches/Spino_Megafauna.xml" />
+    <File Path="../1.7/Patches/TurtleHelmet_velcroboy333.xml" />
+    <File Path="../1.7/Patches/VanillaExpanded_VAET.xml" />
+    <File Path="../1.7/Patches/xrushha_AnimaAnimals.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/RecipeDefs/">
+    <File Path="../1.7/Defs/RecipeDefs/Recipes_Carving.xml" />
+  </Folder>
+  <Folder Name="/XML/Languages/English/Keyed/">
+    <File Path="../Languages/English/Keyed/Report.xml" />
+  </Folder>
 </Solution>
