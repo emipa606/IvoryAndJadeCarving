@@ -10,9 +10,9 @@
   <!-- EN: A small figure carved from ivory. -->
   <ivory_figure.description>Une petite figurine sculptée dans l'ivoire.</ivory_figure.description>
   <!-- EN: jade band -->
-  <jade_band.label>bande de jade</jade_band.label>
+  <jade_band.label>bracelet en jade</jade_band.label>
   <!-- EN: A pretty band worn on the wrist. Increases social abilities slightly. -->
-  <jade_band.description>Un joli bracelet que l'on porte au poignet. Augmente légèrement les compétences sociales.</jade_band.description>
+  <jade_band.description>Un joli bracelet qui se porte au poignet. Améliore légèrement les compétences sociales.</jade_band.description>
   <!-- EN: jade urn -->
   <jade_urn.label>urne en jade</jade_urn.label>
   <!-- EN: A small urn carved from jade. -->
@@ -25,4 +25,10 @@
   <UnfinishedCarvedSculpture.label>sculpture inachevée</UnfinishedCarvedSculpture.label>
   <!-- EN: An unfinished carving. -->
   <UnfinishedCarvedSculpture.description>Une sculpture inachevée.</UnfinishedCarvedSculpture.description>
+  <engraved_DankPyon_DireBoarTusk.label>défense de sanglier géant gravée</engraved_DankPyon_DireBoarTusk.label>
+  <engraved_DankPyon_DireBoarTusk.description>Une défense de sanglier géant gravée.</engraved_DankPyon_DireBoarTusk.description>
+  <engraved_DankPyon_DaerAntler.label>bois de daer gravé</engraved_DankPyon_DaerAntler.label>
+  <engraved_DankPyon_DaerAntler.description>Un bois de daer gravé.</engraved_DankPyon_DaerAntler.description>
+  <engraved_DankPyon_RoxHorn.label>corne de rox gravée</engraved_DankPyon_RoxHorn.label>
+  <engraved_DankPyon_RoxHorn.description>Une corne de rox gravée.</engraved_DankPyon_RoxHorn.description>
 </LanguageData>
